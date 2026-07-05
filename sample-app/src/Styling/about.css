@@ -1,0 +1,29 @@
+.about-container {
+  width: 80%;
+  margin: auto;
+  margin-top: 40px;
+}
+
+.about-card {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  line-height: 1.6;
+}
+
+.about-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+.about-card h3 {
+  margin-top: 20px;
+  color: #2563eb;
+}
+
+.about-card ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
